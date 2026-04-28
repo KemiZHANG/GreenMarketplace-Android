@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- State when the button is pressed -->
+    <item android:drawable="@drawable/bg_radius_button_selected" android:state_pressed="true" />
+    <!-- State when the button is selected (e.g., clicked) -->
+    <item android:drawable="@drawable/bg_radius_button_selected" android:state_selected="true" />
+    <!-- Default state -->
+    <item android:drawable="@drawable/bg_radius_button_unselected" />
+</selector>

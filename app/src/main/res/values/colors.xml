@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_green">#3E5F44</color>
+    <color name="navbargreen">#ABE7B2</color>
+    <color name="turquoise">#93BFC7</color>
+    <color name="selectedIconBg">#577D4C</color>
+    <color name="lightGreen">#C8E6C9</color>
+    <color name="mainBgColor">#DDF3D5</color>
+</resources>

@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">GreenMarketplace</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="default_section_number">0</string>
+    <string name="default_section_title">Section Title</string>
+
+    <string name="notifications_updates">Notifications &amp; Updates</string>
+    <string name="neighbourhood_watch">Neighbourhood Watch</string>
+    <string name="alert_radius_text">Alert me for ANY new free items posted within:</string>
+
+    <string name="km_1">1KM</string>
+    <string name="km_3">3KM</string>
+    <string name="km_5">5KM</string>
+
+    <string name="search_alert_plywood">Search Alert: Plywood</string>
+
+    <string name="plywood_alert_1">A neighbour just posted "Plywood scrapes" 1.8km away!</string>
+    <string name="plywood_alert_2">A neighbour just posted "Plywood scrapes" 2.4km away!</string>
+    <string name="plywood_alert_3">A neighbour just posted "Plywood scrapes" 3.0km away!</string>
+
+    <string name="mins_3">3 mins ago</string>
+    <string name="mins_10">10 mins ago</string>
+    <string name="mins_30">30 mins ago</string>
+    <string name="notifications_n_updates" />
+    <string name="one_km" />
+    <string name="three_km" />
+    <string name="five_km" />
+    <string name="alert_me_for_any_new_free_items_posted_within" />
+    <string name="a_neighbour_just_posted_plywood_scrapes_1_8km_away" />
+    <string name="three_mins_ago" />
+    <string name="a_neighbour_just_posted_plywood_scrapes_2_4km_away" />
+    <string name="ten_mins_ago" />
+    <string name="a_neighbour_just_posted_plywood_scrapes_3_0km_away" />
+    <string name="thirty_mins_ago" />
+    <string name="green_marketplace_logo">Green Marketplace Logo</string>
+    <string name="_5km">5km</string>
+    <string name="alert">Alert me for ANY new free items posted within :</string>
+    <string name="_1km">1km</string>
+    <string name="_3km">3km</string>
+    <string name="search_alert">search_alert</string>
+    <string name="search_alert_plywood_1">Search Alert: Plywood</string>
+    <string name="detail_plywood1">A neighbour just posted \"Plywood scrapes\" 0.8km away!</string>
+    <string name="timedetail_plywood1">3 mins ago</string>
+    <string name="search_alert2">search_alert</string>
+    <string name="detail_plywood2">A neighbour just posted \"Plywood scrapes\" 0.8km away!</string>
+    <string name="search_alert3">search_alert</string>
+    <string name="detail_plywood3">A neighbour just posted \"Plywood scrapes\" 2.4km away!</string>
+    <string name="search_alert_plywood3">Search Alert: Plywood</string>
+    <string name="search_alert_plywood4">Search Alert: Plywood</string>
+    <string name="distance1">1KM</string>
+    <string name="distance2">3KM</string>
+    <string name="distance3">5KM</string>
+    <string name="time_detail_plywood2">3 mins ago</string>
+    <string name="time_detail_plywood_3">3 mins ago</string>
+    <string name="notifications_updates2"><![CDATA[Notifications & Updates]]></string>
+    <string name="neighbourhood_watch2">Neighbourhood Watch</string>
+    <string name="imagesell3">imageSell3</string>
+    <string name="imagesell1">imageSell1</string>
+    <string name="imagesell2">imageSell2</string>
+
+</resources>
+
+

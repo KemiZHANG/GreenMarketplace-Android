@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mainBgColor"
+    tools:context=".NotificationsPage">
+
+
+    <ImageView
+        android:id="@+id/top_second"
+        android:layout_width="379dp"
+        android:layout_height="76dp"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:src="@drawable/marketplace_1__1"
+        android:backgroundTint="@color/mainBgColor"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/notificationupdates"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="13dp"
+        android:layout_marginBottom="21dp"
+        android:text="@string/notifications_updates2"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/top_second"
+        app:layout_constraintStart_toStartOf="@+id/top_second"
+        app:layout_constraintTop_toTopOf="@+id/top_second"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <ImageView
+        android:id="@+id/notificationlogo"
+        android:layout_width="38dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="16dp"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:src="@drawable/marketplace_2__1"
+        app:layout_constraintBottom_toBottomOf="@+id/notificationupdates"
+        app:layout_constraintEnd_toEndOf="@+id/top_second"
+        app:layout_constraintTop_toTopOf="@+id/notificationupdates" />
+
+    <ImageView
+        android:id="@+id/backgroundNeighbour"
+        android:layout_width="0dp"
+        android:layout_height="128dp"
+        android:layout_marginTop="8dp"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:src="@drawable/marketplace_3__1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/top_second" />
+
+    <ImageView
+        android:id="@+id/redLogo"
+        android:layout_width="39dp"
+        android:layout_height="41dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:src="@drawable/marketplace_4__1"
+        app:layout_constraintStart_toStartOf="@+id/backgroundNeighbour"
+        app:layout_constraintTop_toTopOf="@+id/backgroundNeighbour" />
+
+    <TextView
+        android:id="@+id/neighbourhoodWatch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="@string/neighbourhood_watch2"
+        android:textSize="24sp"
+        android:textStyle="bold" 
+        app:layout_constraintBottom_toBottomOf="@+id/redLogo"
+        app:layout_constraintStart_toEndOf="@+id/redLogo"
+        app:layout_constraintTop_toTopOf="@+id/redLogo" />
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switchRadius"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        android:padding="12dp"
+        app:layout_constraintBottom_toBottomOf="@+id/neighbourhoodWatch"
+        app:layout_constraintEnd_toEndOf="@+id/backgroundNeighbour"
+        app:layout_constraintTop_toTopOf="@+id/neighbourhoodWatch" />
+
+    <TextView
+        android:id="@+id/alert"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:text="@string/alert"
+        app:layout_constraintStart_toStartOf="@+id/backgroundNeighbour"
+        app:layout_constraintTop_toBottomOf="@+id/neighbourhoodWatch" />
+
+    <!-- Group for Radius Selection -->
+    <LinearLayout
+        android:id="@+id/radiusGroup"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:paddingHorizontal="16dp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="@+id/backgroundNeighbour"
+        app:layout_constraintStart_toStartOf="@+id/backgroundNeighbour"
+        app:layout_constraintTop_toBottomOf="@+id/alert"
+        app:layout_constraintBottom_toBottomOf="@+id/backgroundNeighbour">
+
+        <TextView
+            android:id="@+id/onekmbox"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_radius_button_selector"
+            android:text="@string/distance1"
+            android:gravity="center"
+            android:textColor="@color/radius_button_text_selector"
+            android:textSize="14sp"
+            android:layout_marginHorizontal="4dp"/>
+
+        <TextView
+            android:id="@+id/threekmbox"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_radius_button_selector"
+            android:text="@string/distance2"
+            android:gravity="center"
+            android:textColor="@color/radius_button_text_selector"
+            android:textSize="14sp"
+            android:layout_marginHorizontal="4dp" />
+
+        <TextView
+            android:id="@+id/fivekmbox"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_radius_button_selector"
+            android:text="@string/distance3"
+            android:gravity="center"
+            android:textColor="@color/radius_button_text_selector"
+            android:textSize="14sp"
+            android:layout_marginHorizontal="4dp" />
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/notificationsRecyclerView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:paddingHorizontal="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_nav"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/backgroundNeighbour"
+        tools:listitem="@layout/item_notification" />
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@drawable/bg_bottom_nav_rounded"
+        android:backgroundTint="@null"
+        android:elevation="10dp"
+        android:outlineProvider="background"
+        app:activeIndicatorLabelPadding="0dp"
+        app:itemActiveIndicatorStyle="@style/App.Custom.Indicator"
+        app:itemIconTint="@color/nav_itemcolor"
+        app:itemTextColor="@color/nav_itemcolor"
+        app:labelVisibilityMode="unlabeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:menu="@menu/bottom_nav_menu" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
